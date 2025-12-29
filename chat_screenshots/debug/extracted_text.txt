@@ -1,0 +1,52 @@
+==================================================
+LEFT SIDE RAW OCR:
+==================================================
+©) How about hair growth
+KIENDIEL @
+
+Hello how are you
+
+© Message...
+
+
+==================================================
+VERY BOTTOM RAW OCR:
+==================================================
+@) Hello how are you
+© tp. OBE
+
+
+==================================================
+RIGHT SIDE RAW OCR:
+==================================================
+GE ne eee
+9 @G
+
+If you want to support hair growth, foods rich in vitamins like A, C, and E, along
+with iron and zinc, can help - think leafy greens, nuts, and eggs. Biotin, which is
+eggs and almonds, is also great for hair health.
+So you're saying you want to supplement with vitamin D, magnesium, and
+calcium?
+Got it, and yeah | meant to say zine too—it’s awesome for hair gron
+29 @G
+
+
+==================================================
+CLEANED THEIR MESSAGES:
+==================================================
+  1. How about hair growth
+  2. KIENDIEL @
+  3. Hello how are you
+  4. tp. OBE
+
+==================================================
+CLEANED MY MESSAGES:
+==================================================
+  1. GE ne eee
+  2. 9 @G
+  3. If you want to support hair growth, foods rich in vitamins like A, C, and E, along
+  4. eggs and almonds, is also great for hair health.
+  5. So you're saying you want to supplement with vitamin D, magnesium, and
+  6. calcium?
+  7. Got it, and yeah | meant to say zine too—it’s awesome for hair gron
+  8. 29 @G
